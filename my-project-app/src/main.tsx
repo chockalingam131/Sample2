@@ -1,0 +1,11 @@
+// filepath: d:\Practice Projects\Sample2\my-project-app\src\main.tsx
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import App from './ui/App';
+
+const root = ReactDOM.createRoot(document.getElementById('root') as HTMLElement);
+root.render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
+);
